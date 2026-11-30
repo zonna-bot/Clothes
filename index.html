@@ -175,7 +175,7 @@ function colorShort(c){
 }
 function build(){
  const s=sel,p=[];
- p.push(s.style?`人物穿著${s.style}風格服裝`:'人物穿著一套服裝');
+ p.push(s.style?`參考上傳的圖片，臉型、髮型保持99.99%相似，穿著${s.style}風格服裝`:'人物穿著一套服裝');
  if(s.top)p.push(`上身穿著${s.top}`);
  if(s.bottom)p.push(`${s.top?'搭配':'下身穿著'}${s.bottom}`);
  if(s.outer)p.push(`外搭${s.outer}`);
